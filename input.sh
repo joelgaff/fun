@@ -312,44 +312,98 @@ echo ""
 echo -e "${GREEN}${BOLD}System ready.${NC}"
 sleep 1
 
-# Main loop
-while true; do
+# Main sequence (runs once)
+clear
+
+# Show scrolling code for a few seconds
+echo -e "${CYAN}${BOLD}=== MONITORING NETWORK TRAFFIC ===${NC}\n"
+scroll_code 4
+
+# Show critical error (this clears screen)
+show_error
+
+# Wait for user input with dots
+read_password
+
+# Show data recovered (this clears screen)
+show_recovered
+
+# Continue scrolling
+clear
+echo -e "${CYAN}${BOLD}=== RESUMING OPERATIONS ===${NC}\n"
+scroll_code 3
+
+# Wait for enter to continue
+echo ""
+echo -e "${YELLOW}${BOLD}Press ENTER to continue monitoring...${NC}"
+read -r
+
+# After user presses enter, do more processing before second error
+clear
+echo -e "${CYAN}${BOLD}=== DEEP SYSTEM SCAN IN PROGRESS ===${NC}\n"
+scroll_code 10
+
+# Show second error (system overload)
+show_overload_error
+
+# Wait for user input with dots
+read_password
+
+# Show system repaired
+show_system_repaired
+
+# Final scrolling before shutdown
+clear
+echo -e "${CYAN}${BOLD}=== SYSTEM STABILIZING ===${NC}\n"
+scroll_code 15
+
+# TV shutdown effect
+clear
+sleep 0.3
+
+# Shrinking effect
+for i in {1..5}; do
     clear
-
-    # Show scrolling code for a few seconds
-    echo -e "${CYAN}${BOLD}=== MONITORING NETWORK TRAFFIC ===${NC}\n"
-    scroll_code 4
-
-    # Show critical error (this clears screen)
-    show_error
-
-    # Wait for user input with dots
-    read_password
-
-    # Show data recovered (this clears screen)
-    show_recovered
-
-    # Continue scrolling
-    clear
-    echo -e "${CYAN}${BOLD}=== RESUMING OPERATIONS ===${NC}\n"
-    scroll_code 3
-
-    # Wait for enter to continue
     echo ""
-    echo -e "${YELLOW}${BOLD}Press ENTER to continue monitoring...${NC}"
-    read -r
+    echo ""
+    echo ""
+    echo -e "${DIM}═══════════════════════════════════${NC}"
+    sleep 0.05
+done
 
-    # After user presses enter, do more processing before second error
+for i in {1..3}; do
     clear
-    echo -e "${CYAN}${BOLD}=== DEEP SYSTEM SCAN IN PROGRESS ===${NC}\n"
-    scroll_code 10
+    echo ""
+    echo ""
+    echo ""
+    echo ""
+    echo -e "${DIM}═══════════════${NC}"
+    sleep 0.05
+done
 
-    # Show second error (system overload)
-    show_overload_error
+clear
+echo ""
+echo ""
+echo ""
+echo ""
+echo ""
+echo -e "${DIM}━━━${NC}"
+sleep 0.1
 
-    # Wait for user input with dots
-    read_password
+clear
+echo ""
+echo ""
+echo ""
+echo ""
+echo ""
+echo -e "${DIM}•${NC}"
+sleep 0.2
 
-    # Show system repaired
-    show_system_repaired
+# Final zap
+clear
+
+# Leave blinking cursor
+tput cnorm
+while true; do
+    sleep 1
 done
