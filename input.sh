@@ -357,49 +357,18 @@ clear
 echo -e "${CYAN}${BOLD}=== SYSTEM STABILIZING ===${NC}\n"
 scroll_code 15
 
-# TV shutdown effect
-clear
-sleep 0.3
-
-# Shrinking effect
-for i in {1..5}; do
-    clear
-    echo ""
-    echo ""
-    echo ""
-    echo -e "${DIM}═══════════════════════════════════${NC}"
-    sleep 0.05
-done
-
-for i in {1..3}; do
-    clear
-    echo ""
-    echo ""
-    echo ""
-    echo ""
-    echo -e "${DIM}═══════════════${NC}"
-    sleep 0.05
-done
-
+# Abort sequence
 clear
 echo ""
 echo ""
+echo -e "${RED}ABORTING...${NC}"
+sleep 0.5
+echo -e "${RED}ABORTING...${NC}"
+sleep 0.5
+echo -e "${RED}ABORTING...${NC}"
+sleep 0.5
 echo ""
-echo ""
-echo ""
-echo -e "${DIM}━━━${NC}"
-sleep 0.1
 
-clear
-echo ""
-echo ""
-echo ""
-echo ""
-echo ""
-echo -e "${DIM}•${NC}"
-sleep 0.2
-
-# Final zap
 clear
 
 # Leave blinking cursor
