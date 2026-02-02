@@ -1,6 +1,6 @@
-# Fun Terminal Scripts
+# Just for fun
 
-A collection of entertaining terminal scripts.
+A collection of entertaining terminal scripts and such.
 
 ## input.sh
 
@@ -11,6 +11,8 @@ A Hollywood-style "hacker" terminal simulation that mimics the over-the-top comp
 This script creates an immersive terminal experience that runs through a complete sequence of fake system errors, recoveries, and diagnostics before dramatically shutting down.
 
 ### How it works (step-by-step)
+
+Just enter fake passwords and codes, hit enter, and add some dramatic gasps for effect.  Here are the complete details:
 
 1. **Initialization (3 seconds)**
    - Shows "SECURE TERMINAL v3.7.2" header with ASCII box
